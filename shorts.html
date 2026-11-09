@@ -54,16 +54,16 @@ function phone(top, inT, outT, shots) {
 
 let els = [];
 window.__load = (short) => {
-  // id is <from>-<to>[-<locale>]; captures are assets/<locale>/iphone/<from>-to-<to>-*.png
+  // id is <from>-<to>[-<locale>]; captures are captures/<locale>/<from>-to-<to>-*.png
   const [from, to, loc = 'en'] = short.id.split('-');
-  const dir = `assets/${loc}/iphone`, slug = `${from}-to-${to}`, S = short.seconds_per_step;
+  const dir = `captures/${loc}`, slug = `${from}-to-${to}`, S = short.seconds_per_step;
   const t1 = HOOK, t2 = t1 + S, t3 = t2 + S, end = t3 + S, done = t3 + S / 2;
   const [s1, s2, s3] = short.steps.map(esc);
   const stage = document.getElementById('stage');
   stage.lang = loc;
   stage.innerHTML = '<div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>'
     + txt('', `<div class="head">${esc(short.hook)}</div><div class="sub" style="margin-top:44px">${esc(short.title)}</div>`, 560, .2, t1 - .4)
-    + phone(440, t1, end, [[`${dir}/01-home.png`, t1, t2], [`${dir}/${slug}-1-sheet.png`, t2, t3], [`${dir}/${slug}-2-setup.png`, t3, done], [`${dir}/${slug}-3-result.png`, done]])
+    + phone(440, t1, end, [[`${dir}/reel-home.png`, t1, t2], [`${dir}/${slug}-1-sheet.png`, t2, t3], [`${dir}/${slug}-2-setup.png`, t3, done], [`${dir}/${slug}-3-result.png`, done]])
     + txt('pill', `<b>1</b> ${s1}`, 270, t1 + .2, t2, 'pop')
     + txt('pill', `<b>2</b> ${s2}`, 270, t2 + .1, t3, 'pop')
     + txt('pill', `<b>3</b> ${s3}`, 270, t3 + .1, done, 'pop')

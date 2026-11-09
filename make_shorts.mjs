@@ -1,6 +1,7 @@
 #!/usr/bin/env bun
 // Render vertical Shorts from a JSON spec: bun make_shorts.mjs shorts.json out/ [id ...]
-// Screenshots, mockup, icon and soundtrack come from the sibling universalConverter checkout.
+// App screens come from captures/ (gitignored; see universalConverter scripts/capture-reel-shots.sh).
+// Mockup, icon and soundtrack come from the sibling universalConverter checkout.
 import http from "node:http";
 import { spawn } from "node:child_process";
 import { existsSync } from "node:fs";
@@ -25,8 +26,8 @@ await mkdir(outDir, { recursive: true });
 // A missing capture would otherwise render a silent blank phone screen.
 for (const { id } of shorts) {
   const [from, to, loc = "en"] = id.split("-");
-  const names = ["01-home", ...["1-sheet", "2-setup", "3-result"].map((n) => `${from}-to-${to}-${n}`)];
-  for (const n of names) if (!existsSync(join(TOOL, "assets", loc, "iphone", `${n}.png`))) throw new Error(`${id}: missing capture ${loc}/${n}.png`);
+  const names = ["reel-home", ...["1-sheet", "2-setup", "3-result"].map((n) => `${from}-to-${to}-${n}`)];
+  for (const n of names) if (!existsSync(join(ROOT, "captures", loc, `${n}.png`))) throw new Error(`${id}: missing capture ${loc}/${n}.png`);
 }
 
 const server = http.createServer(async (req, res) => {
