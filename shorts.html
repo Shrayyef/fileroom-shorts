@@ -1,0 +1,97 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Fileroom Shorts</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@500;600;700&display=block" rel="stylesheet" />
+<style>
+  /* Same look as universalConverter/tools/appstore-screenshots/reels.html */
+  :root { --navy:#0b1422; --muted:#aab6cc; --amber:#f7bf52; --amber-deep:#e58c0d;
+    --teal:31,158,143; --purple:155,93,229; --amber-rgb:247,178,61;
+    --display:"Bricolage Grotesque",sans-serif; --body:"Plus Jakarta Sans",sans-serif; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:#000; }
+  #stage { position:relative; width:1080px; height:1920px; overflow:hidden; background:var(--navy); color:#fff; font-family:var(--body); }
+  .glow { position:absolute; border-radius:50%; }
+  .g1 { width:1300px; height:1100px; left:-560px; top:-420px; background:radial-gradient(closest-side,rgba(var(--teal),.6),rgba(var(--teal),0)); }
+  .g2 { width:1400px; height:1200px; right:-600px; bottom:-460px; background:radial-gradient(closest-side,rgba(var(--purple),.55),rgba(var(--purple),0)); }
+  .g3 { width:1000px; height:900px; left:-480px; bottom:-380px; background:radial-gradient(closest-side,rgba(var(--amber-rgb),.3),rgba(var(--amber-rgb),0)); }
+  [data-in] { position:absolute; opacity:0; }
+  .txt { left:0; right:0; text-align:center; padding:0 80px; }
+  .head { font-family:var(--display); font-weight:800; font-size:112px; line-height:1.02; letter-spacing:-.03em; }
+  .sub { font-size:48px; line-height:1.4; font-weight:600; color:var(--muted); }
+  .pill { display:inline-flex; align-items:center; gap:16px; font-family:var(--display); font-weight:700; font-size:46px;
+    padding:24px 40px; border-radius:40px; background:rgba(18,28,46,.9); border:2px solid rgba(255,255,255,.16);
+    box-shadow:0 24px 60px rgba(0,0,0,.45); }
+  .pill b { color:var(--amber); }
+  .ok { background:linear-gradient(160deg,#3ed598,#1ca06e); color:#04140d; border:0; box-shadow:0 24px 70px rgba(62,213,152,.45); }
+  .ok b { color:#04140d; }
+  .phone { left:230px; width:620px; height:1263px; filter:drop-shadow(0 40px 80px rgba(0,0,0,.6)); }
+  .phone .mk { position:absolute; inset:0; width:100%; height:100%; z-index:2; }
+  .phone .screen { position:absolute; overflow:hidden; background:#000; z-index:3; }
+  .phone .screen img { width:100%; height:100%; object-fit:cover; object-position:top; }
+  .icon { width:260px; height:260px; border-radius:23%; box-shadow:0 30px 90px rgba(var(--amber-rgb),.45); }
+  .brand { font-family:var(--display); font-weight:800; font-size:120px; letter-spacing:-.03em; margin-top:40px; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+/* Deterministic timeline: every [data-in] element is a pure function of t, so the
+   exporter can seek frame by frame. */
+const HOOK = 3, CTA = 3;
+const MK = { w:1022, h:2082, l:52, t:46, sw:918, sh:1990, r:126 }; // mockup.png screen window
+const pct = (a, b) => (a / b * 100) + '%';
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const txt = (cls, html, top, a, b, fx = 'up') =>
+  `<div data-in="${a}" data-out="${b ?? ''}" data-fx="${fx}" class="txt" style="top:${top}px"><div class="${cls}">${html}</div></div>`;
+function phone(top, inT, outT, shots) {
+  const imgs = shots.map(([src, a, b]) => `<img data-in="${a}" data-out="${b ?? ''}" data-fx="fade" style="position:absolute;inset:0" src="${src}">`).join('');
+  return `<div data-in="${inT}" data-out="${outT}" data-fx="rise" class="phone" style="top:${top}px">
+    <div class="screen" style="left:${pct(MK.l, MK.w)};top:${pct(MK.t, MK.h)};width:${pct(MK.sw, MK.w)};height:${pct(MK.sh, MK.h)};border-radius:${MK.r / MK.sw * 100}% / ${MK.r / MK.sh * 100}%">${imgs}</div>
+    <img class="mk" src="assets/mockup.png"></div>`;
+}
+
+let els = [];
+window.__load = (short) => {
+  // id is <from>-<to>[-<locale>]; captures are assets/<locale>/iphone/<from>-to-<to>-*.png
+  const [from, to, loc = 'en'] = short.id.split('-');
+  const dir = `assets/${loc}/iphone`, slug = `${from}-to-${to}`, S = short.seconds_per_step;
+  const t1 = HOOK, t2 = t1 + S, t3 = t2 + S, end = t3 + S, done = t3 + S / 2;
+  const [s1, s2, s3] = short.steps.map(esc);
+  const stage = document.getElementById('stage');
+  stage.lang = loc;
+  stage.innerHTML = '<div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>'
+    + txt('', `<div class="head">${esc(short.hook)}</div><div class="sub" style="margin-top:44px">${esc(short.title)}</div>`, 560, .2, t1 - .4)
+    + phone(440, t1, end, [[`${dir}/01-home.png`, t1, t2], [`${dir}/${slug}-1-sheet.png`, t2, t3], [`${dir}/${slug}-2-setup.png`, t3, done], [`${dir}/${slug}-3-result.png`, done]])
+    + txt('pill', `<b>1</b> ${s1}`, 270, t1 + .2, t2, 'pop')
+    + txt('pill', `<b>2</b> ${s2}`, 270, t2 + .1, t3, 'pop')
+    + txt('pill', `<b>3</b> ${s3}`, 270, t3 + .1, done, 'pop')
+    + txt('pill ok', `<b>3</b> ${s3}`, 270, done + .1, end, 'pop')
+    + `<div data-in="${end + .1}" data-fx="pop" class="txt" style="top:600px"><img class="icon" src="assets/icon.png"><div class="brand">Fileroom</div></div>`
+    + txt('sub', esc(short.cta), 1060, end + .6);
+  els = [...stage.querySelectorAll('[data-in]')];
+  window.__fonts = Promise.all(['800 1em "Bricolage Grotesque"', '700 1em "Bricolage Grotesque"', '600 1em "Plus Jakarta Sans"'].map(f => document.fonts.load(f, stage.textContent)));
+  return end + CTA;
+};
+const clamp = x => Math.max(0, Math.min(1, x));
+const easeOut = p => 1 - Math.pow(1 - p, 3);
+const back = p => 1 + 2.7 * Math.pow(p - 1, 3) + 1.7 * Math.pow(p - 1, 2);
+window.__render = t => {
+  document.querySelectorAll('.glow').forEach((el, i) =>
+    el.style.transform = `translate(${Math.sin(t * .4 + i * 2) * 60}px,${Math.cos(t * .3 + i) * 50}px)`);
+  for (const el of els) {
+    const a = +el.dataset.in, b = el.dataset.out ? +el.dataset.out : Infinity;
+    const pin = clamp((t - a) / .45), pout = clamp((t - b) / .35);
+    let tf = '';
+    if (el.dataset.fx === 'up') tf = `translateY(${(1 - easeOut(pin)) * 70 - pout * 40}px)`;
+    if (el.dataset.fx === 'rise') tf = `translateY(${(1 - easeOut(pin)) * 1000 + pout * 200}px)`;
+    if (el.dataset.fx === 'pop') tf = `scale(${pin < 1 ? .6 + .4 * back(pin) : 1 - pout * .1})`;
+    el.style.opacity = easeOut(pin) * (1 - pout);
+    el.style.transform = tf;
+  }
+};
+window.__ready = true;
+</script>
+</body>
+</html>
