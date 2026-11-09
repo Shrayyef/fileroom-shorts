@@ -1,0 +1,66 @@
+[
+  {
+    "id": "m4a-mp3",
+    "title": "Convert M4A to MP3 on iPhone",
+    "hook": "Voice memo won't play?",
+    "steps": ["Open Fileroom, tap Choose a file", "Pick your M4A, then tap MP3", "Tap Convert to MP3, then Save"],
+    "cta": "Free on the App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3",
+    "title": "Convert MP4 to MP3 on iPhone",
+    "hook": "Need just the audio from a video?",
+    "steps": ["Open Fileroom, tap Choose a file", "Pick your MP4, then tap MP3", "Tap Convert to MP3, then Save"],
+    "cta": "Free on the App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3",
+    "title": "Convert FLAC to MP3 on iPhone",
+    "hook": "Lossless file too big?",
+    "steps": ["Open Fileroom, tap Choose a file", "Pick your FLAC, then tap MP3", "Tap Convert to MP3, then Save"],
+    "cta": "Free on the App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3",
+    "title": "Convert WAV to MP3 on iPhone",
+    "hook": "WAV taking up all your space?",
+    "steps": ["Open Fileroom, tap Choose a file", "Pick your WAV, then tap MP3", "Tap Convert to MP3, then Save"],
+    "cta": "Free on the App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4",
+    "title": "Convert WebM to MP4 on iPhone",
+    "hook": "Video won't play on your phone?",
+    "steps": ["Open Fileroom, tap Choose a file", "Pick your WebM, then tap MP4", "Tap Convert to MP4, then Save"],
+    "cta": "Free on the App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg",
+    "title": "Convert PDF to JPEG on iPhone",
+    "hook": "Need a PDF page as an image?",
+    "steps": ["Open Fileroom, tap Choose a file", "Pick your PDF, then tap JPEG", "Tap Convert to JPEG to get page 1"],
+    "cta": "Free on the App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif",
+    "title": "Convert MOV to GIF on iPhone",
+    "hook": "Turn a clip into a GIF?",
+    "steps": ["Open Fileroom, tap Choose a file", "Pick your MOV, then tap GIF", "Tap Convert to GIF, then Save"],
+    "cta": "Free on the App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3-tr",
+    "title": "iPhone'da OGG'yi MP3'e dönüştür",
+    "hook": "OGG dosyası çalmıyor mu?",
+    "steps": ["Fileroom'u aç, Dosya seç'e dokun", "OGG dosyanı seç, MP3'e dokun", "MP3 biçimine dönüştür'e dokun, sonra Kaydet"],
+    "cta": "Free on the App Store. Link in bio.",
+    "seconds_per_step": 3
+  }
+]
