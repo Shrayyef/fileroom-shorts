@@ -25,7 +25,8 @@ await mkdir(outDir, { recursive: true });
 
 // A missing capture would otherwise render a silent blank phone screen.
 for (const { id } of shorts) {
-  const [from, to, loc = "en"] = id.split("-");
+  const [from, to, ...rest] = id.split("-");
+  const loc = rest.join("-") || "en"; // pt-BR and zh-Hans contain a hyphen
   const names = ["reel-home", ...["1-sheet", "2-setup", "3-result"].map((n) => `${from}-to-${to}-${n}`)];
   for (const n of names) if (!existsSync(join(ROOT, "captures", loc, `${n}.png`))) throw new Error(`${id}: missing capture ${loc}/${n}.png`);
 }
@@ -41,7 +42,7 @@ const server = http.createServer(async (req, res) => {
 });
 await new Promise((r) => server.listen(PORT, r));
 
-const browser = await puppeteer.launch({ executablePath: CHROME, headless: "new", protocolTimeout: 300000, args: ["--force-device-scale-factor=1"] });
+const browser = await puppeteer.launch({ executablePath: CHROME, headless: "new", timeout: 120000, protocolTimeout: 300000, args: ["--force-device-scale-factor=1"] });
 const page = await browser.newPage();
 await page.setViewport({ width: W, height: H, deviceScaleFactor: 1 });
 await page.goto(`http://localhost:${PORT}/shorts.html`, { waitUntil: "networkidle0" });

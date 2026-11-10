@@ -3,7 +3,11 @@
     "id": "m4a-mp3",
     "title": "Convert M4A to MP3 on iPhone",
     "hook": "Voice memo won't play?",
-    "steps": ["Open Fileroom, tap Choose a file", "Pick your M4A, then tap MP3", "Tap Convert to MP3, then Save"],
+    "steps": [
+      "Open Fileroom, tap Choose a file",
+      "Pick your M4A, then tap MP3",
+      "Tap Convert to MP3, then Save"
+    ],
     "cta": "Free on the App Store. Link in bio.",
     "seconds_per_step": 3
   },
@@ -11,7 +15,11 @@
     "id": "mp4-mp3",
     "title": "Convert MP4 to MP3 on iPhone",
     "hook": "Need just the audio from a video?",
-    "steps": ["Open Fileroom, tap Choose a file", "Pick your MP4, then tap MP3", "Tap Convert to MP3, then Save"],
+    "steps": [
+      "Open Fileroom, tap Choose a file",
+      "Pick your MP4, then tap MP3",
+      "Tap Convert to MP3, then Save"
+    ],
     "cta": "Free on the App Store. Link in bio.",
     "seconds_per_step": 3
   },
@@ -19,7 +27,11 @@
     "id": "flac-mp3",
     "title": "Convert FLAC to MP3 on iPhone",
     "hook": "Lossless file too big?",
-    "steps": ["Open Fileroom, tap Choose a file", "Pick your FLAC, then tap MP3", "Tap Convert to MP3, then Save"],
+    "steps": [
+      "Open Fileroom, tap Choose a file",
+      "Pick your FLAC, then tap MP3",
+      "Tap Convert to MP3, then Save"
+    ],
     "cta": "Free on the App Store. Link in bio.",
     "seconds_per_step": 3
   },
@@ -27,7 +39,11 @@
     "id": "wav-mp3",
     "title": "Convert WAV to MP3 on iPhone",
     "hook": "WAV taking up all your space?",
-    "steps": ["Open Fileroom, tap Choose a file", "Pick your WAV, then tap MP3", "Tap Convert to MP3, then Save"],
+    "steps": [
+      "Open Fileroom, tap Choose a file",
+      "Pick your WAV, then tap MP3",
+      "Tap Convert to MP3, then Save"
+    ],
     "cta": "Free on the App Store. Link in bio.",
     "seconds_per_step": 3
   },
@@ -35,7 +51,11 @@
     "id": "webm-mp4",
     "title": "Convert WebM to MP4 on iPhone",
     "hook": "Video won't play on your phone?",
-    "steps": ["Open Fileroom, tap Choose a file", "Pick your WebM, then tap MP4", "Tap Convert to MP4, then Save"],
+    "steps": [
+      "Open Fileroom, tap Choose a file",
+      "Pick your WebM, then tap MP4",
+      "Tap Convert to MP4, then Save"
+    ],
     "cta": "Free on the App Store. Link in bio.",
     "seconds_per_step": 3
   },
@@ -43,7 +63,11 @@
     "id": "pdf-jpeg",
     "title": "Convert PDF to JPEG on iPhone",
     "hook": "Need a PDF page as an image?",
-    "steps": ["Open Fileroom, tap Choose a file", "Pick your PDF, then tap JPEG", "Tap Convert to JPEG to get page 1"],
+    "steps": [
+      "Open Fileroom, tap Choose a file",
+      "Pick your PDF, then tap JPEG",
+      "Tap Convert to JPEG to get page 1"
+    ],
     "cta": "Free on the App Store. Link in bio.",
     "seconds_per_step": 3
   },
@@ -51,16 +75,1080 @@
     "id": "mov-gif",
     "title": "Convert MOV to GIF on iPhone",
     "hook": "Turn a clip into a GIF?",
-    "steps": ["Open Fileroom, tap Choose a file", "Pick your MOV, then tap GIF", "Tap Convert to GIF, then Save"],
+    "steps": [
+      "Open Fileroom, tap Choose a file",
+      "Pick your MOV, then tap GIF",
+      "Tap Convert to GIF, then Save"
+    ],
     "cta": "Free on the App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3",
+    "title": "Convert OGG to MP3 on iPhone",
+    "hook": "OGG file won't play?",
+    "steps": [
+      "Open Fileroom, tap Choose a file",
+      "Pick your OGG, then tap MP3",
+      "Tap Convert to MP3, then Save"
+    ],
+    "cta": "Free on the App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "m4a-mp3-ar",
+    "title": "حوّل M4A إلى MP3 على iPhone",
+    "hook": "المذكرة الصوتية لا تعمل؟",
+    "steps": [
+      "افتح Fileroom واضغط «اختر ملفًا»",
+      "اختر ملف M4A ثم اضغط MP3",
+      "اضغط «تحويل إلى MP3» ثم «حفظ»"
+    ],
+    "cta": "مجاني على App Store. الرابط في البايو.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3-ar",
+    "title": "حوّل MP4 إلى MP3 على iPhone",
+    "hook": "تحتاج الصوت فقط من الفيديو؟",
+    "steps": [
+      "افتح Fileroom واضغط «اختر ملفًا»",
+      "اختر ملف MP4 ثم اضغط MP3",
+      "اضغط «تحويل إلى MP3» ثم «حفظ»"
+    ],
+    "cta": "مجاني على App Store. الرابط في البايو.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3-ar",
+    "title": "حوّل FLAC إلى MP3 على iPhone",
+    "hook": "ملف الصوت كبير جدًا؟",
+    "steps": [
+      "افتح Fileroom واضغط «اختر ملفًا»",
+      "اختر ملف FLAC ثم اضغط MP3",
+      "اضغط «تحويل إلى MP3» ثم «حفظ»"
+    ],
+    "cta": "مجاني على App Store. الرابط في البايو.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3-ar",
+    "title": "حوّل WAV إلى MP3 على iPhone",
+    "hook": "ملفات WAV تملأ مساحتك؟",
+    "steps": [
+      "افتح Fileroom واضغط «اختر ملفًا»",
+      "اختر ملف WAV ثم اضغط MP3",
+      "اضغط «تحويل إلى MP3» ثم «حفظ»"
+    ],
+    "cta": "مجاني على App Store. الرابط في البايو.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4-ar",
+    "title": "حوّل WebM إلى MP4 على iPhone",
+    "hook": "الفيديو لا يعمل على هاتفك؟",
+    "steps": [
+      "افتح Fileroom واضغط «اختر ملفًا»",
+      "اختر ملف WebM ثم اضغط MP4",
+      "اضغط «تحويل إلى MP4» ثم «حفظ»"
+    ],
+    "cta": "مجاني على App Store. الرابط في البايو.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg-ar",
+    "title": "حوّل PDF إلى JPEG على iPhone",
+    "hook": "تحتاج صفحة PDF كصورة؟",
+    "steps": [
+      "افتح Fileroom واضغط «اختر ملفًا»",
+      "اختر ملف PDF ثم اضغط JPEG",
+      "اضغط «تحويل إلى JPEG» لتحصل على الصفحة 1"
+    ],
+    "cta": "مجاني على App Store. الرابط في البايو.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif-ar",
+    "title": "حوّل MOV إلى GIF على iPhone",
+    "hook": "تريد تحويل مقطع إلى GIF؟",
+    "steps": [
+      "افتح Fileroom واضغط «اختر ملفًا»",
+      "اختر ملف MOV ثم اضغط GIF",
+      "اضغط «تحويل إلى GIF» ثم «حفظ»"
+    ],
+    "cta": "مجاني على App Store. الرابط في البايو.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3-ar",
+    "title": "حوّل OGG إلى MP3 على iPhone",
+    "hook": "ملف OGG لا يعمل؟",
+    "steps": [
+      "افتح Fileroom واضغط «اختر ملفًا»",
+      "اختر ملف OGG ثم اضغط MP3",
+      "اضغط «تحويل إلى MP3» ثم «حفظ»"
+    ],
+    "cta": "مجاني على App Store. الرابط في البايو.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "m4a-mp3-es",
+    "title": "Convierte M4A a MP3 en iPhone",
+    "hook": "¿Tu nota de voz no se reproduce?",
+    "steps": [
+      "Abre Fileroom y toca Elegir un archivo",
+      "Elige tu M4A y toca MP3",
+      "Toca Convertir a MP3 y luego Guardar"
+    ],
+    "cta": "Gratis en el App Store. Enlace en la bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3-es",
+    "title": "Convierte MP4 a MP3 en iPhone",
+    "hook": "¿Solo necesitas el audio de un vídeo?",
+    "steps": [
+      "Abre Fileroom y toca Elegir un archivo",
+      "Elige tu MP4 y toca MP3",
+      "Toca Convertir a MP3 y luego Guardar"
+    ],
+    "cta": "Gratis en el App Store. Enlace en la bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3-es",
+    "title": "Convierte FLAC a MP3 en iPhone",
+    "hook": "¿Tu archivo sin pérdida pesa demasiado?",
+    "steps": [
+      "Abre Fileroom y toca Elegir un archivo",
+      "Elige tu FLAC y toca MP3",
+      "Toca Convertir a MP3 y luego Guardar"
+    ],
+    "cta": "Gratis en el App Store. Enlace en la bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3-es",
+    "title": "Convierte WAV a MP3 en iPhone",
+    "hook": "¿Los WAV te llenan el espacio?",
+    "steps": [
+      "Abre Fileroom y toca Elegir un archivo",
+      "Elige tu WAV y toca MP3",
+      "Toca Convertir a MP3 y luego Guardar"
+    ],
+    "cta": "Gratis en el App Store. Enlace en la bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4-es",
+    "title": "Convierte WebM a MP4 en iPhone",
+    "hook": "¿El vídeo no se reproduce en tu móvil?",
+    "steps": [
+      "Abre Fileroom y toca Elegir un archivo",
+      "Elige tu WebM y toca MP4",
+      "Toca Convertir a MP4 y luego Guardar"
+    ],
+    "cta": "Gratis en el App Store. Enlace en la bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg-es",
+    "title": "Convierte PDF a JPEG en iPhone",
+    "hook": "¿Necesitas una página de PDF como imagen?",
+    "steps": [
+      "Abre Fileroom y toca Elegir un archivo",
+      "Elige tu PDF y toca JPEG",
+      "Toca Convertir a JPEG para la página 1"
+    ],
+    "cta": "Gratis en el App Store. Enlace en la bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif-es",
+    "title": "Convierte MOV a GIF en iPhone",
+    "hook": "¿Quieres convertir un clip en GIF?",
+    "steps": [
+      "Abre Fileroom y toca Elegir un archivo",
+      "Elige tu MOV y toca GIF",
+      "Toca Convertir a GIF y luego Guardar"
+    ],
+    "cta": "Gratis en el App Store. Enlace en la bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3-es",
+    "title": "Convierte OGG a MP3 en iPhone",
+    "hook": "¿Tu archivo OGG no se reproduce?",
+    "steps": [
+      "Abre Fileroom y toca Elegir un archivo",
+      "Elige tu OGG y toca MP3",
+      "Toca Convertir a MP3 y luego Guardar"
+    ],
+    "cta": "Gratis en el App Store. Enlace en la bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "m4a-mp3-fr",
+    "title": "Convertir M4A en MP3 sur iPhone",
+    "hook": "Votre mémo vocal ne se lit pas ?",
+    "steps": [
+      "Ouvrez Fileroom, touchez Choisir un fichier",
+      "Choisissez votre M4A, touchez MP3",
+      "Touchez Convertir en MP3, puis Enregistrer"
+    ],
+    "cta": "Gratuit sur l’App Store. Lien en bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3-fr",
+    "title": "Convertir MP4 en MP3 sur iPhone",
+    "hook": "Juste le son d’une vidéo ?",
+    "steps": [
+      "Ouvrez Fileroom, touchez Choisir un fichier",
+      "Choisissez votre MP4, touchez MP3",
+      "Touchez Convertir en MP3, puis Enregistrer"
+    ],
+    "cta": "Gratuit sur l’App Store. Lien en bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3-fr",
+    "title": "Convertir FLAC en MP3 sur iPhone",
+    "hook": "Fichier sans perte trop lourd ?",
+    "steps": [
+      "Ouvrez Fileroom, touchez Choisir un fichier",
+      "Choisissez votre FLAC, touchez MP3",
+      "Touchez Convertir en MP3, puis Enregistrer"
+    ],
+    "cta": "Gratuit sur l’App Store. Lien en bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3-fr",
+    "title": "Convertir WAV en MP3 sur iPhone",
+    "hook": "Les WAV saturent votre espace ?",
+    "steps": [
+      "Ouvrez Fileroom, touchez Choisir un fichier",
+      "Choisissez votre WAV, touchez MP3",
+      "Touchez Convertir en MP3, puis Enregistrer"
+    ],
+    "cta": "Gratuit sur l’App Store. Lien en bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4-fr",
+    "title": "Convertir WebM en MP4 sur iPhone",
+    "hook": "La vidéo ne se lit pas sur votre téléphone ?",
+    "steps": [
+      "Ouvrez Fileroom, touchez Choisir un fichier",
+      "Choisissez votre WebM, touchez MP4",
+      "Touchez Convertir en MP4, puis Enregistrer"
+    ],
+    "cta": "Gratuit sur l’App Store. Lien en bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg-fr",
+    "title": "Convertir PDF en JPEG sur iPhone",
+    "hook": "Une page de PDF en image ?",
+    "steps": [
+      "Ouvrez Fileroom, touchez Choisir un fichier",
+      "Choisissez votre PDF, touchez JPEG",
+      "Touchez Convertir en JPEG pour la page 1"
+    ],
+    "cta": "Gratuit sur l’App Store. Lien en bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif-fr",
+    "title": "Convertir MOV en GIF sur iPhone",
+    "hook": "Transformer un clip en GIF ?",
+    "steps": [
+      "Ouvrez Fileroom, touchez Choisir un fichier",
+      "Choisissez votre MOV, touchez GIF",
+      "Touchez Convertir en GIF, puis Enregistrer"
+    ],
+    "cta": "Gratuit sur l’App Store. Lien en bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3-fr",
+    "title": "Convertir OGG en MP3 sur iPhone",
+    "hook": "Votre fichier OGG ne se lit pas ?",
+    "steps": [
+      "Ouvrez Fileroom, touchez Choisir un fichier",
+      "Choisissez votre OGG, touchez MP3",
+      "Touchez Convertir en MP3, puis Enregistrer"
+    ],
+    "cta": "Gratuit sur l’App Store. Lien en bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "m4a-mp3-de",
+    "title": "M4A in MP3 umwandeln auf dem iPhone",
+    "hook": "Sprachmemo spielt nicht ab?",
+    "steps": [
+      "Fileroom öffnen, Datei auswählen tippen",
+      "M4A wählen, dann MP3 tippen",
+      "In MP3 konvertieren tippen, dann Sichern"
+    ],
+    "cta": "Kostenlos im App Store. Link in der Bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3-de",
+    "title": "MP4 in MP3 umwandeln auf dem iPhone",
+    "hook": "Nur den Ton aus einem Video?",
+    "steps": [
+      "Fileroom öffnen, Datei auswählen tippen",
+      "MP4 wählen, dann MP3 tippen",
+      "In MP3 konvertieren tippen, dann Sichern"
+    ],
+    "cta": "Kostenlos im App Store. Link in der Bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3-de",
+    "title": "FLAC in MP3 umwandeln auf dem iPhone",
+    "hook": "Verlustfreie Datei zu groß?",
+    "steps": [
+      "Fileroom öffnen, Datei auswählen tippen",
+      "FLAC wählen, dann MP3 tippen",
+      "In MP3 konvertieren tippen, dann Sichern"
+    ],
+    "cta": "Kostenlos im App Store. Link in der Bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3-de",
+    "title": "WAV in MP3 umwandeln auf dem iPhone",
+    "hook": "WAV-Dateien fressen deinen Speicher?",
+    "steps": [
+      "Fileroom öffnen, Datei auswählen tippen",
+      "WAV wählen, dann MP3 tippen",
+      "In MP3 konvertieren tippen, dann Sichern"
+    ],
+    "cta": "Kostenlos im App Store. Link in der Bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4-de",
+    "title": "WebM in MP4 umwandeln auf dem iPhone",
+    "hook": "Video spielt nicht auf deinem Handy?",
+    "steps": [
+      "Fileroom öffnen, Datei auswählen tippen",
+      "WebM wählen, dann MP4 tippen",
+      "In MP4 konvertieren tippen, dann Sichern"
+    ],
+    "cta": "Kostenlos im App Store. Link in der Bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg-de",
+    "title": "PDF in JPEG umwandeln auf dem iPhone",
+    "hook": "PDF-Seite als Bild gebraucht?",
+    "steps": [
+      "Fileroom öffnen, Datei auswählen tippen",
+      "PDF wählen, dann JPEG tippen",
+      "In JPEG konvertieren tippen für Seite 1"
+    ],
+    "cta": "Kostenlos im App Store. Link in der Bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif-de",
+    "title": "MOV in GIF umwandeln auf dem iPhone",
+    "hook": "Einen Clip zum GIF machen?",
+    "steps": [
+      "Fileroom öffnen, Datei auswählen tippen",
+      "MOV wählen, dann GIF tippen",
+      "In GIF konvertieren tippen, dann Sichern"
+    ],
+    "cta": "Kostenlos im App Store. Link in der Bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3-de",
+    "title": "OGG in MP3 umwandeln auf dem iPhone",
+    "hook": "OGG-Datei spielt nicht ab?",
+    "steps": [
+      "Fileroom öffnen, Datei auswählen tippen",
+      "OGG wählen, dann MP3 tippen",
+      "In MP3 konvertieren tippen, dann Sichern"
+    ],
+    "cta": "Kostenlos im App Store. Link in der Bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "m4a-mp3-pt-BR",
+    "title": "Converta M4A para MP3 no iPhone",
+    "hook": "Sua nota de voz não toca?",
+    "steps": [
+      "Abra o Fileroom, toque em Escolher um arquivo",
+      "Escolha seu M4A e toque em MP3",
+      "Toque em Converter para MP3 e em Salvar"
+    ],
+    "cta": "Grátis na App Store. Link na bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3-pt-BR",
+    "title": "Converta MP4 para MP3 no iPhone",
+    "hook": "Só precisa do áudio de um vídeo?",
+    "steps": [
+      "Abra o Fileroom, toque em Escolher um arquivo",
+      "Escolha seu MP4 e toque em MP3",
+      "Toque em Converter para MP3 e em Salvar"
+    ],
+    "cta": "Grátis na App Store. Link na bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3-pt-BR",
+    "title": "Converta FLAC para MP3 no iPhone",
+    "hook": "Arquivo sem perdas muito grande?",
+    "steps": [
+      "Abra o Fileroom, toque em Escolher um arquivo",
+      "Escolha seu FLAC e toque em MP3",
+      "Toque em Converter para MP3 e em Salvar"
+    ],
+    "cta": "Grátis na App Store. Link na bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3-pt-BR",
+    "title": "Converta WAV para MP3 no iPhone",
+    "hook": "WAV ocupando todo o espaço?",
+    "steps": [
+      "Abra o Fileroom, toque em Escolher um arquivo",
+      "Escolha seu WAV e toque em MP3",
+      "Toque em Converter para MP3 e em Salvar"
+    ],
+    "cta": "Grátis na App Store. Link na bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4-pt-BR",
+    "title": "Converta WebM para MP4 no iPhone",
+    "hook": "O vídeo não abre no celular?",
+    "steps": [
+      "Abra o Fileroom, toque em Escolher um arquivo",
+      "Escolha seu WebM e toque em MP4",
+      "Toque em Converter para MP4 e em Salvar"
+    ],
+    "cta": "Grátis na App Store. Link na bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg-pt-BR",
+    "title": "Converta PDF para JPEG no iPhone",
+    "hook": "Precisa de uma página de PDF como imagem?",
+    "steps": [
+      "Abra o Fileroom, toque em Escolher um arquivo",
+      "Escolha seu PDF e toque em JPEG",
+      "Toque em Converter para JPEG para a página 1"
+    ],
+    "cta": "Grátis na App Store. Link na bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif-pt-BR",
+    "title": "Converta MOV para GIF no iPhone",
+    "hook": "Quer transformar um clipe em GIF?",
+    "steps": [
+      "Abra o Fileroom, toque em Escolher um arquivo",
+      "Escolha seu MOV e toque em GIF",
+      "Toque em Converter para GIF e em Salvar"
+    ],
+    "cta": "Grátis na App Store. Link na bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3-pt-BR",
+    "title": "Converta OGG para MP3 no iPhone",
+    "hook": "Seu arquivo OGG não toca?",
+    "steps": [
+      "Abra o Fileroom, toque em Escolher um arquivo",
+      "Escolha seu OGG e toque em MP3",
+      "Toque em Converter para MP3 e em Salvar"
+    ],
+    "cta": "Grátis na App Store. Link na bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "m4a-mp3-it",
+    "title": "Converti M4A in MP3 su iPhone",
+    "hook": "Il memo vocale non parte?",
+    "steps": [
+      "Apri Fileroom, tocca Scegli un file",
+      "Scegli il tuo M4A, poi tocca MP3",
+      "Tocca Converti in MP3, poi Salva"
+    ],
+    "cta": "Gratis sull’App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3-it",
+    "title": "Converti MP4 in MP3 su iPhone",
+    "hook": "Ti serve solo l’audio di un video?",
+    "steps": [
+      "Apri Fileroom, tocca Scegli un file",
+      "Scegli il tuo MP4, poi tocca MP3",
+      "Tocca Converti in MP3, poi Salva"
+    ],
+    "cta": "Gratis sull’App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3-it",
+    "title": "Converti FLAC in MP3 su iPhone",
+    "hook": "File lossless troppo grande?",
+    "steps": [
+      "Apri Fileroom, tocca Scegli un file",
+      "Scegli il tuo FLAC, poi tocca MP3",
+      "Tocca Converti in MP3, poi Salva"
+    ],
+    "cta": "Gratis sull’App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3-it",
+    "title": "Converti WAV in MP3 su iPhone",
+    "hook": "I WAV ti riempiono la memoria?",
+    "steps": [
+      "Apri Fileroom, tocca Scegli un file",
+      "Scegli il tuo WAV, poi tocca MP3",
+      "Tocca Converti in MP3, poi Salva"
+    ],
+    "cta": "Gratis sull’App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4-it",
+    "title": "Converti WebM in MP4 su iPhone",
+    "hook": "Il video non parte sul telefono?",
+    "steps": [
+      "Apri Fileroom, tocca Scegli un file",
+      "Scegli il tuo WebM, poi tocca MP4",
+      "Tocca Converti in MP4, poi Salva"
+    ],
+    "cta": "Gratis sull’App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg-it",
+    "title": "Converti PDF in JPEG su iPhone",
+    "hook": "Ti serve una pagina PDF come immagine?",
+    "steps": [
+      "Apri Fileroom, tocca Scegli un file",
+      "Scegli il tuo PDF, poi tocca JPEG",
+      "Tocca Converti in JPEG per la pagina 1"
+    ],
+    "cta": "Gratis sull’App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif-it",
+    "title": "Converti MOV in GIF su iPhone",
+    "hook": "Vuoi trasformare una clip in GIF?",
+    "steps": [
+      "Apri Fileroom, tocca Scegli un file",
+      "Scegli il tuo MOV, poi tocca GIF",
+      "Tocca Converti in GIF, poi Salva"
+    ],
+    "cta": "Gratis sull’App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3-it",
+    "title": "Converti OGG in MP3 su iPhone",
+    "hook": "Il file OGG non parte?",
+    "steps": [
+      "Apri Fileroom, tocca Scegli un file",
+      "Scegli il tuo OGG, poi tocca MP3",
+      "Tocca Converti in MP3, poi Salva"
+    ],
+    "cta": "Gratis sull’App Store. Link in bio.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "m4a-mp3-ru",
+    "title": "Конвертируйте M4A в MP3 на iPhone",
+    "hook": "Голосовая заметка не играет?",
+    "steps": [
+      "Откройте Fileroom, нажмите «Выберите файл»",
+      "Выберите M4A, затем нажмите MP3",
+      "Нажмите «Конвертировать в MP3», затем «Сохранить»"
+    ],
+    "cta": "Бесплатно в App Store. Ссылка в профиле.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3-ru",
+    "title": "Конвертируйте MP4 в MP3 на iPhone",
+    "hook": "Нужен только звук из видео?",
+    "steps": [
+      "Откройте Fileroom, нажмите «Выберите файл»",
+      "Выберите MP4, затем нажмите MP3",
+      "Нажмите «Конвертировать в MP3», затем «Сохранить»"
+    ],
+    "cta": "Бесплатно в App Store. Ссылка в профиле.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3-ru",
+    "title": "Конвертируйте FLAC в MP3 на iPhone",
+    "hook": "Файл без потерь слишком большой?",
+    "steps": [
+      "Откройте Fileroom, нажмите «Выберите файл»",
+      "Выберите FLAC, затем нажмите MP3",
+      "Нажмите «Конвертировать в MP3», затем «Сохранить»"
+    ],
+    "cta": "Бесплатно в App Store. Ссылка в профиле.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3-ru",
+    "title": "Конвертируйте WAV в MP3 на iPhone",
+    "hook": "WAV занимают всё место?",
+    "steps": [
+      "Откройте Fileroom, нажмите «Выберите файл»",
+      "Выберите WAV, затем нажмите MP3",
+      "Нажмите «Конвертировать в MP3», затем «Сохранить»"
+    ],
+    "cta": "Бесплатно в App Store. Ссылка в профиле.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4-ru",
+    "title": "Конвертируйте WebM в MP4 на iPhone",
+    "hook": "Видео не открывается на телефоне?",
+    "steps": [
+      "Откройте Fileroom, нажмите «Выберите файл»",
+      "Выберите WebM, затем нажмите MP4",
+      "Нажмите «Конвертировать в MP4», затем «Сохранить»"
+    ],
+    "cta": "Бесплатно в App Store. Ссылка в профиле.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg-ru",
+    "title": "Конвертируйте PDF в JPEG на iPhone",
+    "hook": "Нужна страница PDF как картинка?",
+    "steps": [
+      "Откройте Fileroom, нажмите «Выберите файл»",
+      "Выберите PDF, затем нажмите JPEG",
+      "Нажмите «Конвертировать в JPEG» для страницы 1"
+    ],
+    "cta": "Бесплатно в App Store. Ссылка в профиле.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif-ru",
+    "title": "Конвертируйте MOV в GIF на iPhone",
+    "hook": "Хотите сделать из клипа GIF?",
+    "steps": [
+      "Откройте Fileroom, нажмите «Выберите файл»",
+      "Выберите MOV, затем нажмите GIF",
+      "Нажмите «Конвертировать в GIF», затем «Сохранить»"
+    ],
+    "cta": "Бесплатно в App Store. Ссылка в профиле.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3-ru",
+    "title": "Конвертируйте OGG в MP3 на iPhone",
+    "hook": "Файл OGG не играет?",
+    "steps": [
+      "Откройте Fileroom, нажмите «Выберите файл»",
+      "Выберите OGG, затем нажмите MP3",
+      "Нажмите «Конвертировать в MP3», затем «Сохранить»"
+    ],
+    "cta": "Бесплатно в App Store. Ссылка в профиле.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "m4a-mp3-tr",
+    "title": "iPhone'da M4A'yı MP3'e dönüştür",
+    "hook": "Ses kaydı çalmıyor mu?",
+    "steps": [
+      "Fileroom'u aç, Dosya seç'e dokun",
+      "M4A dosyanı seç, MP3'e dokun",
+      "MP3 biçimine dönüştür'e dokun, sonra Kaydet"
+    ],
+    "cta": "App Store'da ücretsiz. Bağlantı profilde.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3-tr",
+    "title": "iPhone'da MP4'ü MP3'e dönüştür",
+    "hook": "Videodan sadece ses mi lazım?",
+    "steps": [
+      "Fileroom'u aç, Dosya seç'e dokun",
+      "MP4 dosyanı seç, MP3'e dokun",
+      "MP3 biçimine dönüştür'e dokun, sonra Kaydet"
+    ],
+    "cta": "App Store'da ücretsiz. Bağlantı profilde.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3-tr",
+    "title": "iPhone'da FLAC'ı MP3'e dönüştür",
+    "hook": "Kayıpsız dosya çok mu büyük?",
+    "steps": [
+      "Fileroom'u aç, Dosya seç'e dokun",
+      "FLAC dosyanı seç, MP3'e dokun",
+      "MP3 biçimine dönüştür'e dokun, sonra Kaydet"
+    ],
+    "cta": "App Store'da ücretsiz. Bağlantı profilde.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3-tr",
+    "title": "iPhone'da WAV'ı MP3'e dönüştür",
+    "hook": "WAV dosyaları yerini mi dolduruyor?",
+    "steps": [
+      "Fileroom'u aç, Dosya seç'e dokun",
+      "WAV dosyanı seç, MP3'e dokun",
+      "MP3 biçimine dönüştür'e dokun, sonra Kaydet"
+    ],
+    "cta": "App Store'da ücretsiz. Bağlantı profilde.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4-tr",
+    "title": "iPhone'da WebM'i MP4'e dönüştür",
+    "hook": "Video telefonunda açılmıyor mu?",
+    "steps": [
+      "Fileroom'u aç, Dosya seç'e dokun",
+      "WebM dosyanı seç, MP4'e dokun",
+      "MP4 biçimine dönüştür'e dokun, sonra Kaydet"
+    ],
+    "cta": "App Store'da ücretsiz. Bağlantı profilde.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg-tr",
+    "title": "iPhone'da PDF'yi JPEG'e dönüştür",
+    "hook": "PDF sayfası görsel olarak mı lazım?",
+    "steps": [
+      "Fileroom'u aç, Dosya seç'e dokun",
+      "PDF dosyanı seç, JPEG'e dokun",
+      "JPEG biçimine dönüştür'e dokun, 1. sayfa hazır"
+    ],
+    "cta": "App Store'da ücretsiz. Bağlantı profilde.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif-tr",
+    "title": "iPhone'da MOV'u GIF'e dönüştür",
+    "hook": "Klibi GIF yapmak ister misin?",
+    "steps": [
+      "Fileroom'u aç, Dosya seç'e dokun",
+      "MOV dosyanı seç, GIF'e dokun",
+      "GIF biçimine dönüştür'e dokun, sonra Kaydet"
+    ],
+    "cta": "App Store'da ücretsiz. Bağlantı profilde.",
     "seconds_per_step": 3
   },
   {
     "id": "ogg-mp3-tr",
     "title": "iPhone'da OGG'yi MP3'e dönüştür",
     "hook": "OGG dosyası çalmıyor mu?",
-    "steps": ["Fileroom'u aç, Dosya seç'e dokun", "OGG dosyanı seç, MP3'e dokun", "MP3 biçimine dönüştür'e dokun, sonra Kaydet"],
-    "cta": "Free on the App Store. Link in bio.",
+    "steps": [
+      "Fileroom'u aç, Dosya seç'e dokun",
+      "OGG dosyanı seç, MP3'e dokun",
+      "MP3 biçimine dönüştür'e dokun, sonra Kaydet"
+    ],
+    "cta": "App Store'da ücretsiz. Bağlantı profilde.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "m4a-mp3-zh-Hans",
+    "title": "在 iPhone 上将 M4A 转换为 MP3",
+    "hook": "语音备忘录放不了？",
+    "steps": [
+      "打开 Fileroom，轻点“选择文件”",
+      "选择 M4A 文件，再轻点 MP3",
+      "轻点“转换为 MP3”，然后“存储”"
+    ],
+    "cta": "App Store 免费下载。链接在简介。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3-zh-Hans",
+    "title": "在 iPhone 上将 MP4 转换为 MP3",
+    "hook": "只想要视频里的音频？",
+    "steps": [
+      "打开 Fileroom，轻点“选择文件”",
+      "选择 MP4 文件，再轻点 MP3",
+      "轻点“转换为 MP3”，然后“存储”"
+    ],
+    "cta": "App Store 免费下载。链接在简介。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3-zh-Hans",
+    "title": "在 iPhone 上将 FLAC 转换为 MP3",
+    "hook": "无损文件太大？",
+    "steps": [
+      "打开 Fileroom，轻点“选择文件”",
+      "选择 FLAC 文件，再轻点 MP3",
+      "轻点“转换为 MP3”，然后“存储”"
+    ],
+    "cta": "App Store 免费下载。链接在简介。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3-zh-Hans",
+    "title": "在 iPhone 上将 WAV 转换为 MP3",
+    "hook": "WAV 占满了空间？",
+    "steps": [
+      "打开 Fileroom，轻点“选择文件”",
+      "选择 WAV 文件，再轻点 MP3",
+      "轻点“转换为 MP3”，然后“存储”"
+    ],
+    "cta": "App Store 免费下载。链接在简介。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4-zh-Hans",
+    "title": "在 iPhone 上将 WebM 转换为 MP4",
+    "hook": "视频在手机上放不了？",
+    "steps": [
+      "打开 Fileroom，轻点“选择文件”",
+      "选择 WebM 文件，再轻点 MP4",
+      "轻点“转换为 MP4”，然后“存储”"
+    ],
+    "cta": "App Store 免费下载。链接在简介。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg-zh-Hans",
+    "title": "在 iPhone 上将 PDF 转换为 JPEG",
+    "hook": "想把 PDF 页面变成图片？",
+    "steps": [
+      "打开 Fileroom，轻点“选择文件”",
+      "选择 PDF 文件，再轻点 JPEG",
+      "轻点“转换为 JPEG”，得到第 1 页"
+    ],
+    "cta": "App Store 免费下载。链接在简介。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif-zh-Hans",
+    "title": "在 iPhone 上将 MOV 转换为 GIF",
+    "hook": "想把片段做成 GIF？",
+    "steps": [
+      "打开 Fileroom，轻点“选择文件”",
+      "选择 MOV 文件，再轻点 GIF",
+      "轻点“转换为 GIF”，然后“存储”"
+    ],
+    "cta": "App Store 免费下载。链接在简介。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3-zh-Hans",
+    "title": "在 iPhone 上将 OGG 转换为 MP3",
+    "hook": "OGG 文件放不了？",
+    "steps": [
+      "打开 Fileroom，轻点“选择文件”",
+      "选择 OGG 文件，再轻点 MP3",
+      "轻点“转换为 MP3”，然后“存储”"
+    ],
+    "cta": "App Store 免费下载。链接在简介。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "m4a-mp3-ja",
+    "title": "iPhoneでM4AをMP3に変換",
+    "hook": "ボイスメモが再生できない？",
+    "steps": [
+      "Fileroomを開き「ファイルを選択」をタップ",
+      "M4Aを選び、MP3をタップ",
+      "「MP3に変換」をタップして「保存」"
+    ],
+    "cta": "App Storeで無料。リンクはプロフィールから。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3-ja",
+    "title": "iPhoneでMP4をMP3に変換",
+    "hook": "動画の音声だけ欲しい？",
+    "steps": [
+      "Fileroomを開き「ファイルを選択」をタップ",
+      "MP4を選び、MP3をタップ",
+      "「MP3に変換」をタップして「保存」"
+    ],
+    "cta": "App Storeで無料。リンクはプロフィールから。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3-ja",
+    "title": "iPhoneでFLACをMP3に変換",
+    "hook": "ロスレスファイルが大きすぎる？",
+    "steps": [
+      "Fileroomを開き「ファイルを選択」をタップ",
+      "FLACを選び、MP3をタップ",
+      "「MP3に変換」をタップして「保存」"
+    ],
+    "cta": "App Storeで無料。リンクはプロフィールから。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3-ja",
+    "title": "iPhoneでWAVをMP3に変換",
+    "hook": "WAVで容量がいっぱい？",
+    "steps": [
+      "Fileroomを開き「ファイルを選択」をタップ",
+      "WAVを選び、MP3をタップ",
+      "「MP3に変換」をタップして「保存」"
+    ],
+    "cta": "App Storeで無料。リンクはプロフィールから。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4-ja",
+    "title": "iPhoneでWebMをMP4に変換",
+    "hook": "動画がスマホで再生できない？",
+    "steps": [
+      "Fileroomを開き「ファイルを選択」をタップ",
+      "WebMを選び、MP4をタップ",
+      "「MP4に変換」をタップして「保存」"
+    ],
+    "cta": "App Storeで無料。リンクはプロフィールから。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg-ja",
+    "title": "iPhoneでPDFをJPEGに変換",
+    "hook": "PDFのページを画像にしたい？",
+    "steps": [
+      "Fileroomを開き「ファイルを選択」をタップ",
+      "PDFを選び、JPEGをタップ",
+      "「JPEGに変換」をタップで1ページ目を変換"
+    ],
+    "cta": "App Storeで無料。リンクはプロフィールから。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif-ja",
+    "title": "iPhoneでMOVをGIFに変換",
+    "hook": "クリップをGIFにしたい？",
+    "steps": [
+      "Fileroomを開き「ファイルを選択」をタップ",
+      "MOVを選び、GIFをタップ",
+      "「GIFに変換」をタップして「保存」"
+    ],
+    "cta": "App Storeで無料。リンクはプロフィールから。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3-ja",
+    "title": "iPhoneでOGGをMP3に変換",
+    "hook": "OGGファイルが再生できない？",
+    "steps": [
+      "Fileroomを開き「ファイルを選択」をタップ",
+      "OGGを選び、MP3をタップ",
+      "「MP3に変換」をタップして「保存」"
+    ],
+    "cta": "App Storeで無料。リンクはプロフィールから。",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "m4a-mp3-ko",
+    "title": "iPhone에서 M4A를 MP3로 변환",
+    "hook": "음성 메모가 재생되지 않나요?",
+    "steps": [
+      "Fileroom을 열고 ‘파일 선택’을 탭",
+      "M4A 파일을 고르고 MP3 탭",
+      "‘MP3(으)로 변환’을 탭하고 ‘저장’"
+    ],
+    "cta": "App Store에서 무료. 링크는 프로필에.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mp4-mp3-ko",
+    "title": "iPhone에서 MP4를 MP3로 변환",
+    "hook": "영상에서 오디오만 필요한가요?",
+    "steps": [
+      "Fileroom을 열고 ‘파일 선택’을 탭",
+      "MP4 파일을 고르고 MP3 탭",
+      "‘MP3(으)로 변환’을 탭하고 ‘저장’"
+    ],
+    "cta": "App Store에서 무료. 링크는 프로필에.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "flac-mp3-ko",
+    "title": "iPhone에서 FLAC을 MP3로 변환",
+    "hook": "무손실 파일이 너무 큰가요?",
+    "steps": [
+      "Fileroom을 열고 ‘파일 선택’을 탭",
+      "FLAC 파일을 고르고 MP3 탭",
+      "‘MP3(으)로 변환’을 탭하고 ‘저장’"
+    ],
+    "cta": "App Store에서 무료. 링크는 프로필에.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "wav-mp3-ko",
+    "title": "iPhone에서 WAV를 MP3로 변환",
+    "hook": "WAV가 저장 공간을 다 차지하나요?",
+    "steps": [
+      "Fileroom을 열고 ‘파일 선택’을 탭",
+      "WAV 파일을 고르고 MP3 탭",
+      "‘MP3(으)로 변환’을 탭하고 ‘저장’"
+    ],
+    "cta": "App Store에서 무료. 링크는 프로필에.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "webm-mp4-ko",
+    "title": "iPhone에서 WebM을 MP4로 변환",
+    "hook": "휴대폰에서 영상이 재생되지 않나요?",
+    "steps": [
+      "Fileroom을 열고 ‘파일 선택’을 탭",
+      "WebM 파일을 고르고 MP4 탭",
+      "‘MP4(으)로 변환’을 탭하고 ‘저장’"
+    ],
+    "cta": "App Store에서 무료. 링크는 프로필에.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "pdf-jpeg-ko",
+    "title": "iPhone에서 PDF를 JPEG로 변환",
+    "hook": "PDF 페이지를 이미지로 쓰고 싶나요?",
+    "steps": [
+      "Fileroom을 열고 ‘파일 선택’을 탭",
+      "PDF 파일을 고르고 JPEG 탭",
+      "‘JPEG(으)로 변환’을 탭해 1페이지 받기"
+    ],
+    "cta": "App Store에서 무료. 링크는 프로필에.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "mov-gif-ko",
+    "title": "iPhone에서 MOV를 GIF로 변환",
+    "hook": "클립을 GIF로 만들고 싶나요?",
+    "steps": [
+      "Fileroom을 열고 ‘파일 선택’을 탭",
+      "MOV 파일을 고르고 GIF 탭",
+      "‘GIF(으)로 변환’을 탭하고 ‘저장’"
+    ],
+    "cta": "App Store에서 무료. 링크는 프로필에.",
+    "seconds_per_step": 3
+  },
+  {
+    "id": "ogg-mp3-ko",
+    "title": "iPhone에서 OGG를 MP3로 변환",
+    "hook": "OGG 파일이 재생되지 않나요?",
+    "steps": [
+      "Fileroom을 열고 ‘파일 선택’을 탭",
+      "OGG 파일을 고르고 MP3 탭",
+      "‘MP3(으)로 변환’을 탭하고 ‘저장’"
+    ],
+    "cta": "App Store에서 무료. 링크는 프로필에.",
     "seconds_per_step": 3
   }
 ]
