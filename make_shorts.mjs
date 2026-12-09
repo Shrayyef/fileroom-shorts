@@ -24,10 +24,11 @@ const shorts = only.length ? spec.filter((s) => only.includes(s.id)) : spec;
 await mkdir(outDir, { recursive: true });
 
 // A missing capture would otherwise render a silent blank phone screen.
-for (const { id } of shorts) {
+for (const { id, slug } of shorts) {
   const [from, to, ...rest] = id.split("-");
   const loc = rest.join("-") || "en"; // pt-BR and zh-Hans contain a hyphen
-  const names = ["reel-home", ...["1-sheet", "2-setup", "3-result"].map((n) => `${from}-to-${to}-${n}`)];
+  const base = slug || `${from}-to-${to}`; // tool reels (open-rar, pdf-unlock…) name their captures
+  const names = ["reel-home", ...["1-sheet", "2-setup", "3-result"].map((n) => `${base}-${n}`)];
   for (const n of names) if (!existsSync(join(ROOT, "captures", loc, `${n}.png`))) throw new Error(`${id}: missing capture ${loc}/${n}.png`);
 }
 

@@ -65,7 +65,7 @@ window.__load = (short) => {
   // id is <from>-<to>[-<locale>]; captures are captures/<locale>/<from>-to-<to>-*.png
   const [from, to, ...rest] = short.id.split('-');
   const loc = rest.join('-') || 'en'; // pt-BR and zh-Hans contain a hyphen
-  const dir = `captures/${loc}`, slug = `${from}-to-${to}`, S = short.seconds_per_step;
+  const dir = `captures/${loc}`, slug = short.slug || `${from}-to-${to}`, S = short.seconds_per_step;
   const t1 = HOOK, t2 = t1 + S, t3 = t2 + S, end = t3 + S, done = t3 + S / 2;
   const [s1, s2, s3] = short.steps.map(esc);
   const stage = document.getElementById('stage');
